@@ -1,6 +1,6 @@
 # Kalender nutzen
 
-Der debevet Kalender bietet Ihnen die Mög   lichkeit, Termine zu hinterlegen, dabei können für mehrere Kollegen je eigene Kalender 
+Der debevet Kalender bietet Ihnen die Möglichkeit, Termine zu hinterlegen, dabei können für mehrere Kollegen je eigene Kalender 
 genutzt werden. 
 
 ## Kalender erstellen
@@ -62,7 +62,6 @@ Achten Sie darauf, dass die Termine im korrekten Kalender, also Benutzer hinterl
 ![](../../static/img/Admin/kalender_termine5.png)
 :::  
 
-<
 ## Kalender abonnieren  
 
 Um eine schnelle Einrichtung einer "nur Lesen" Funktion zu ermöglichen, können Sie den Praxiskalender abonnieren.  
@@ -80,29 +79,29 @@ Anleitungen der Systeme sind jeweils verlinkt.
 Bitte beachten Sie, dass diese Form des Abonnements eine Zeitverzögerung bedeuten kann. Google bietet auf diesem Weg keine sekündliche 
 Live-update Variante.
 
-:::    
-
+:::   
+  
 ## Kalender synchronisieren 
 
-Wenn Sie Ihren persönlichen Kalender mit dem debevet Kalender synchronisieren möchte, können Sie dieses selbst einrichten.  
-Der Unterschied zum Abonnement liegt vor allem darin, dass die Synchronisation "schneller" sein kann. Die Einrichtung ist aber aufwändiger.
+Wenn Sie Ihren persönlichen Kalender mit dem debenvet Kalender synchronisieren möchte, können Sie dieses selbst einrichten.    
 
-### Zugriffsrechte gewähren 
+Der Unterschied zum Abonnement liegt vor allem darin, dass die Synchronisation "schneller" sein kann. Die Einrichtung ist aber aufwändiger.
+### Zugriffsrechte gewähren
 
 Bevor Sie DAVdroid oder eine ähnliche Anwendung auf Ihrem Smartphone einrichten können, müssen Sie dem jeweiligen Benutzer die Zugriffsrechte gewähren.
 
-Wählen Sie hierzu unten links mit Klick auf das Personensymbol bei Ihrem Nutzernamen den Menüpunkt **Kundenkonto** und dann **Benutzer**.    
+Wählen Sie hierzu unten links mit Klick auf das Personensymbol bei Ihrem Nutzernamen den Menüpunkt **Kundenkonto** und dann **Benutzer**.
 
-![](../../static/img/Admin/davdroid-konto.png)  
+![](../../static/img/Admin/davdroid-konto.png)
 
 Alle Benutzer, die mit Ihrer Praxis verknüpft sind, werden aufgelistet.
-Wählen Sie nun aus der Liste den gewünschten Benutzer aus und öffnen seine Bearbeitungsseite, indem Sie auf den Link in der Spalte Benutzername klicken.  
+Wählen Sie nun aus der Liste den gewünschten Benutzer aus und öffnen seine Bearbeitungsseite, indem Sie auf den Link in der Spalte Benutzername klicken.
 
-Drücken Sie nun oben rechts auf **Zugriffsrechte**. Sofern sie noch nicht aktiviert sind, wählen Sie die Checkboxen bei **Kalender** und ggf. bei **Kontakte** an.  
+Drücken Sie nun oben rechts auf **Zugriffsrechte**. Sofern sie noch nicht aktiviert sind, wählen Sie die Checkboxen bei **Kalender** und ggf. bei **Kontakte** an.
 
-![](../../static/img/Admin/davdroid-checkboxen.png)   
+![](../../static/img/Admin/davdroid-checkboxen.png)
 
-### DAVdroid einrichten  
+### DAVdroid einrichten
 
 Wenn Sie DAVdroid installiert und gestartet haben, melden Sie sich folgendermaßen an:
 
@@ -110,14 +109,15 @@ In das Feld Basis-URL geben Sie "sync.debevet.de" ein
 
 Der Benutzername setzt sich aus Ihrer Praxisnummer und dem jeweiligen Benutzernamen zusammen: Wenn Ihre Praxisnummer 012345 und Ihr Benutzername benutzer wäre, müssten Sie in das Eingabefeld von DAVdroid 012345_benutzer eingeben.
 
+<<<<<<< Updated upstream
 Das Passwort ist das Passwort des jeweiligen Benutzers.  
 =======
-Das Passwort ist das Passwort des jeweiligen Benutzers.    
+Das Passwort ist das Passwort des jeweiligen Benutzers.
 
 ![](../../static/img/Admin/davdroid-einrichten.png)
 
 
-### Kalender mit iphone oder ipad synchronisiseren  
+### Kalender mit iphone oder ipad synchronisiseren
 
 Öffnen Sie an Ihrem Mobilgerät die **Einstellungen** und wählen den Einstellungspunkt **Kalender**.
 Wählen Sie **Accounts** und dann **Account hinzufügen**.
@@ -140,7 +140,45 @@ Das Passwort ist das Passwort des jeweiligen Benutzers. Die Beschreibung können
 
 Sollten sie eine Meldung wie die folgende sehen, klicken Sie auf **Fortfahren**.
 
-![](../../static/img/Admin/kalender4.png)
+![](../../static/img/Admin/kalender4.png)  
+
+### Kalender mit dem iPhone oder iPad synchronisiseren  
+
+
+Debevet bietet Ihnen die Möglichkeit, sowohl ausgewählte debevet-Kalender als auch Ihre Kundendaten mit Ihrem
+iPhone oder iPad zu synchronisieren. Termine können ebenfalls mit dem Smartphone erstellt werden und werden nach 
+debevet geschrieben. Kundendaten werden lediglich zum Lesen synchronisiert.   
+
+Öffnen Sie an Ihrem Mobilgerät die **Einstellungen** und wählen den Einstellungspunkt **Kalender**. 
+Wählen Sie **Accounts** und dann **Account hinzufügen**.  
+
+![](../../static/img/Admin/kalender1.png) 
+
+Nun wählen Sie ganz unten **Andere**.  
+Dann wählen Sie **CalDAV Account hinzufügen**.  
+
+![](../../static/img/Admin/kalender2.png)  
+
+Füllen Sie die Felder aus. Als Server geben Sie **sync.debevet.de** ein.
+
+Der Benutzername setzt sich aus Ihrer Praxisnummer und dem jeweiligen Benutzernamen zusammen:
+Wenn ihre Praxisnummer 012345 und Ihr Benutzername mustm wäre, müssten Sie in das Eingabefeld 012345_mustm eingeben.
+
+Das Passwort ist das Passwort des jeweiligen Benutzers. Die Beschreibung können Sie für sich frei wählen. Drücken Sie nun oben rechts auf **Weiter**.  
+
+![](../../static/img/Admin/kalender3.png)   
+
+Sollten sie eine Meldung wie die folgende sehen, klicken Sie auf **Fortfahren**.  
+
+![](../../static/img/Admin/kalender4.png)  
+
+### Kalender mit Android synchronisieren   
+
+Mithilfe von CalDAV-Anwendungen, wie z.B. DAVdroid, können Sie Ihren Praxis-Kalender und Ihre Kunden mit dem Kalender
+oder der Kontaktliste Ihres Smartphones oder Tablets synchronisieren. Ebenfalls können Termine nach debevet geschrieben werden. 
+Kontaktinformationen (Name, Anschrift etc.) können aktuell nur gelesen über das Android-Gerät aber nicht verändert werden.   
+
+
 
 
 
