@@ -82,9 +82,7 @@ Nun bekommen Sie einen Link, mit dem Sie den Kalender in verschiedenen Systemen 
 Bitte beachten Sie, dass es bei dieser Form des Abonnements eine Zeitverzögerung geben kann.   
 
 :::   
-  
-=======
-:::   
+
 
 ## Kalender abonnieren  
 
