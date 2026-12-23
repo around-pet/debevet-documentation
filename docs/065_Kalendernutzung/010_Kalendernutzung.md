@@ -1,6 +1,6 @@
 # Kalender nutzen
 
-Der debevet Kalender bietet Ihnen die Möglichkeit, Termine zu hinterlegen, dabei können für mehrere Kollegen je eigene Kalender 
+Der debevet Kalender bietet Ihnen die Mög   lichkeit, Termine zu hinterlegen, dabei können für mehrere Kollegen je eigene Kalender 
 genutzt werden. 
 
 ## Kalender erstellen
@@ -60,11 +60,32 @@ anklicken oder **Termin anlegen**, sind die Daten des Kunden bereits eingetragen
 
 Achten Sie darauf, dass die Termine im korrekten Kalender, also Benutzer hinterlegt werden, falls mehrere vorhanden sind.  
 ![](../../static/img/Admin/kalender_termine5.png)
-:::
-  
+
+:::   
+
+## Kalender abonnieren  
+
+Um eine schnelle Einrichtung einer "nur Lesen" Funktion zu ermöglichen, können Sie den Praxiskalender abonnieren.  
+Klicken Sie dazu oben rechts in der Kalenderansicht auf "Kalender abonnieren".  
+
+![kalenderabo1.png](../../static/img/Admin/kalenderabo1.png)   
+
+Nun wird Ihnen ein Link angezeigt und Sie können in verschiedenen Systemen diesen für das Abonnement nutzen. Die 
+Anleitungen der Systeme sind jeweils verlinkt.  
+
+![kalenderabo2.png](../../static/img/Admin/kalenderabo2.png)   
+
+:::caution Achtung:  
+
+Bitte beachten Sie, dass diese Form des Abonnements eine Zeitverzögerung bedeuten kann. Google bietet auf diesem Weg keine sekündliche 
+Live-update Variante.  
+
+:::   
+
 ## Kalender synchronisieren 
 
-Wenn Sie Ihren persönlichen Kalender mit dem debenvet Kalender synchronisieren möchte, können Sie dieses selbst einrichten.  
+Wenn Sie Ihren persönlichen Kalender mit dem debevet Kalender synchronisieren möchte, können Sie dieses selbst einrichten.  
+Der Unterschied zum Abonnement liegt vor allem darin, dass die Synchronisation "schneller" sein kann. Die Einrichtung ist aber aufwändiger.
 
 ### Kalender mit dem iPhone oder iPad synchronisiseren  
 
@@ -126,7 +147,6 @@ Der Benutzername setzt sich aus Ihrer Praxisnummer und dem jeweiligen Benutzerna
 
 Das Passwort ist das Passwort des jeweiligen Benutzers.  
 
-![](../../static/img/Admin/davdroid-einrichten.png)  
 
 
 
