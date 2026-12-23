@@ -1,22 +1,15 @@
-# Kasse  
+# Kasse und Kassenbuch
 
-Generell bietet debevet interne Buchhaltung kein eigenes Kassenbuch. Dies ist vor allem wichtig für die Pflicht zur Aufzeichnung, 
-bitte beachten Sie dies! Die meisten unserer Kunden buchen deswegen die Collmex Schnittstelle, um ein voll digitales und automatisch "mitlaufendes 
-Kassenbuch" zu haben.
+Wenn Sie unsere debevet interne Buchhaltung nutzen, können Sie ab Dez. 2026 ein Kassenbuch aktivieren. Dieses kann dann im Rahmen
+einer offenen Ladenkasse zum elektronischen Aufzeichnen genutzt werden. 
 
-Allerdings werden natürlich die Barzahlungen dennoch als "Kasse" gebucht, dies entspricht aber alleinstehend nicht der Aufzeichnungspflicht.   
-
-Bitte beachten Sie generell folgende Informationen (Stand September 2025)     
-
-
+Wenn Sie die Collmex oder Lexware Erweiterung nutzen, ist bei beiden auch ein Kassenbuch enthalten. 
+ 
 ## Offene Ladenkasse oder TSE?   
 
 Bisher boten weder die debevet Buchhaltung noch Collmex eine TSE-Schnittstelle und somit auch keine TSE-Nummer zum melden an Ihr Finanzamt.  
 Falls Sie bisher eine offene Ladenkasse genutzt haben, kann diese zunächst auch weiter genutzt werden. Genauere rechtliche Hintergründe 
 bitten wir, mit dem Steuerberater oder dem Finanzamt zu klären.   
-
-**Die Nutzung des Collmex Kassenbuches erfüllt alle Auflagen der offenen Ladenkasse.**  
-
 
 Da dennoch viele Finanzämter die TSE fordern, haben wir ab August 2025 im debevet für beide Varianten (Collmex und debevet Buchhaltung)  
 die Möglichkeit, für 15,00 Euro monatlich eine TSE-Schnittstelle hinzuzubuchen.  
@@ -54,7 +47,102 @@ benötigten Daten/Nummern an, die Sie beim Finanzamt melden müssen.
   
 Dies sieht dann so aus (Daten hier unlesbar gemacht!)
 
-![](../../static/img/erweiterungen/tsedaten.png)
+![](../../static/img/erweiterungen/tsedaten.png)    
+
+## Kassenbuch aktivieren  
+
+Bitte beachten Sie, dass dies nur im Rahmen der Nutzung der debevet Buchhaltung verfügbar ist! (ab Jan. 2027)  
+
+Um das Kassenbuch aktiv zu nutzen, klicken Sie links in der Hauptmenüleiste auf "Buchhaltung" und dann "Kassenbuch".   
+
+![kassenbuch1.png](../../static/img/Buchhaltung/kassenbuch1.png)   
+
+Hier erscheinen nun einige Hinweise, die zu beachten sind, wenn ein elektronisches Kassenbuch rechtlich korrekt geführt werden soll.  
+
+Anschließend werden Sie aufgefordert, die Kasse zu zählen, damit der Bestand korrekt erfasst ist.   
+
+### Hinweise zum Führen des Kassenbuchs   
+
+Mit der Nutzung des elektronischen Kassenbuchs ändern sich einige Abläufe bei der Erfassung und Korrektur von Barzahlungen.
+
+Gemäß § 146 Abs. 1 und 4 der Abgabenordnung (AO) sind Kasseneinnahmen und Kassenausgaben täglich, vollständig und nachvollziehbar zu erfassen.
+Nachträgliche Änderungen müssen transparent dokumentiert werden.
+
+Bitte beachten Sie daher folgende Punkte:
+
+Führen Sie an jedem Geschäftstag einen Kassenabschluss durch und gleichen Sie den tatsächlichen Bargeldbestand mit dem erfassten Bestand ab.  
+
+Abgeschlossene Kassenbestände können nachträglich nicht mehr verändert werden.  
+
+Nachträgliche Rechnungskorrekturen und Änderungen von Zahlungsarten erfolgen über die dafür vorgesehenen Korrekturfunktionen.  
+Diese verändern den Kassenbestand vergangener Tage NICHT, sondern es erfolgt jeweils ein Korrektureintrag ohne Bargeldbewegung am aktuellen Tag.
+  
+Erfassen Sie Bargeldeinnahmen und -ausgaben ausschließlich entsprechend den tatsächlich erfolgten Bargeldbewegungen.  
+
+Das Kassenbuch unterstützt Sie dabei, die gesetzlichen Anforderungen an eine ordnungsgemäße Kassenführung gemäß den GoBD einzuhalten.
+
+Weitere Informationen zur Nutzung des Kassenbuchs und zum Umgang mit nachträglichen Korrekturen finden Sie in unserem Handbuch.  
+
+### Korrekturen im Nachhinein (Kassenbuch)  
+
+:::caution Achtung!  
+
+Bitte beachten Sie, dass dieser Text nur dann gilt, wenn Sie das Kassenbuch aktiviert haben!     
+
+:::
+
+Sollten Sie abends beim Kassenabschluss feststellen, dass eine Differenz besteht, versuchen Sie zunächst, nach den üblichen Fehlern zu suchen: 
+
+* Wurde evtl. eine Rechnung bar gebucht und via EC gezahlt? 
+* Wurde evtl. eine Ausgabe getätigt, die noch nicht in den Lieferantenrechnungen eingebucht wurde?   
+* Wurde evtl. eine Rechnung als EC gebucht und bar bezahlt?     
+
+Änderungen am selben Tag können immer einfach durch stornieren und neu ausstellen korrigieren. Wurde jedoch ein Kassenabschluss bereits 
+durchgeführt, sind die Änderungen ein wenig komplizierter. Dies liegt an den rechtlichen Vorschriften.   
+
+Wenn Sie eine Zahlung stornieren wollen, die an einem abgeschlossenen Tag in der Vergangenheit liegt, werden Sie zunächst gefragt, 
+um was es sich handelt. Dabei gibt es ohne reellen Bargeldfluss nur folgende Varianten: 
+
+* Die Zahlungsart wurde falsch erfasst (die Rechnung wurde also damals gar nicht bar bezahlt)  oder   
+* Die Rechnung muss noch einmal geändert werden, z.B. weil etwas fehlt, Chipnummer, die Adresse falsch war oder Ähnliches     
+
+
+![kassenbuch_storno1.png](../../static/img/Buchhaltung/kassenbuch_storno1.png)  
+
+Wenn Sie die Zahlungsart falsch erfasst hatten, kann dies nun geändert werden, dies wird dann als Korrektureintrag im Kassenbuch hinterlegt.   
+
+![kassenbuch_storno2.png](../../static/img/Buchhaltung/kassenbuch_storno2.png)
+
+Diese Änderung wird genau dokumentiert, so ist es gesetzlich vorgeschrieben.  
+
+![kassenbuch_storno3.png](../../static/img/Buchhaltung/kassenbuch_storno3.png)
+
+Im zweiten Fall (also das komplette Ändern der Rechnung) wird die Zahlung sozusagen "zwischengelagert" und kann dann beim neu Ausstellen der neuen Rechnung an diese "geknüpft" werden.   
+Der Tagesabschluss des "alten" Tages ändert sich nicht und der Bestand der Kasse bleibt ebenso unverändert. Es wird lediglich
+eine Aufzeichnung im Kassenbuch geben.       
+
+Dies sieht dann oben im Kassenbuch in der "Zwischenlagerung" so aus:  
+
+![kassenbuch_storno5.png](../../static/img/Buchhaltung/kassenbuch_storno5.png)
+
+Wenn Sie die Rechnung neu erstellen und buchen, müssen Sie anschließend im Kassenbuch diese zurückgehaltene Zahlung der geänderten Rechnung zuweisen.  
+  
+![kassenbuch_storno6.png](../../static/img/Buchhaltung/kassenbuch_storno6.png)
+
+:::caution Achtung!
+ 
+Wenn Sie reell Bargeld zurückzahlen, MUSS dies IMMER über eine Gutschrift erfolgen.    
+ 
+:::   
+
+## Kassenbuch ausdrucken/ versenden  
+
+Wenn Sie das Kassenbuch ausdrucken oder via pdf an Ihren Steuerberater versenden wollen, können Sie einfach den gewünschten Zeitraum 
+anzeigen lassen und anschließend auf das "Drucken" Symbol klicken.   
+
+![kassenbuch_print.png](../../static/img/Buchhaltung/kassenbuch_print.png)   
+
+Die sich nun öffnende pdf Datei können Sie einfach speichern und anschließend auf Wunsch versenden.
 
 ## Verschiedene Buchungen aus der Kasse   
 
@@ -68,7 +156,16 @@ Dazu gehören:
 - Ausgaben aus der Kasse (z.B. Porto, Benzin, Bedarf etc.)  
 - Bei Beginn der Software: Anfangsbestand der Kasse
 
-## Kassenbuchungen über Lieferantenrechnung durchführen  
+## Kassenbuchungen über Lieferantenrechnung durchführen    
+
+:::caution Achtung   
+
+Bitte beachten Sie: Wenn Sie unser debevet-internes Kassenbuch nutzen, finden Sie die Buchungsvorlagen für "Privatentnahmen", 
+"Privateinlagen" und "Transfer Kasse zu Bank" im Kassenbuch selbst. (oben rechts, Vorlagen)    
+Kassendifferenzen werden in diesem Falle beim Tagesabschluss erfasst. 
+
+:::   
+
 
 Egal, welchen der Schritte Sie durchführen möchten, der einfachste Weg ist der, über die Lieferantenrechnungen zu arbeiten.   
 Klicken Sie dazu auf das "LKW Symbol" und dann "Lieferantenrechnungen".   
@@ -109,10 +206,16 @@ entsprechend geändert.
 ![](../../static/img/Buchhaltung/bareinzahlung5.png)  
 
 ## Kassenstart / Anfangsbestand   
+
+
 Wenn Sie zu unserer Software wechseln, haben Sie vermutlich keinen Kassenbestand von Null Euro am Beginn des ersten Arbeitstages 
 mit debevet.   
 
-Um den korrekten Startbestand am Tag 1 einzugeben, gehen Sie bitte wie folgt vor:   
+Wie der Startbestand erfasst wird, variiert, je nachdem ob Sie unser Kassenbuch nutzen oder dieses nicht nutzen. Beim Aktivieren des Kassenbuchs
+wird der Anfangsbestand abgefragt. 
+
+Wenn Sie ohne unser Kassenbuch arbeiten möchten, gehen Sie wie folgt vor: 
+
 
 1. Klicken Sie "Buchhaltung" und dort "Belege" und dann oben rechts "Vorlagen"
 
