@@ -84,13 +84,12 @@ Bitte beachten Sie, dass es bei dieser Form des Abonnements eine Zeitverzögerun
   
 ## Kalender synchronisieren 
 
-Wenn Sie Ihren persönlichen Kalender mit dem debenvet Kalender synchronisieren möchte, können Sie dieses selbst einrichten.  
-<<<<<<< Updated upstream
+Wenn Sie Ihren persönlichen Kalender mit dem debenvet Kalender synchronisieren möchte, können Sie dieses selbst einrichten.    
+
+Der Unterschied zum Abonnement liegt vor allem darin, dass die Synchronisation "schneller" sein kann. Die Einrichtung ist aber aufwändiger.
 
 ### Kalender mit dem iPhone oder iPad synchronisiseren  
-=======
-Der Unterschied zum Abonnement liegt vor allem in der "Schnelligkeit". Das Einrichten ist jedoch etwas "komplizierter". 
->>>>>>> Stashed changes
+
 
 Debevet bietet Ihnen die Möglichkeit, sowohl ausgewählte debevet-Kalender als auch Ihre Kundendaten mit Ihrem
 iPhone oder iPad zu synchronisieren. Termine können ebenfalls mit dem Smartphone erstellt werden und werden nach 
