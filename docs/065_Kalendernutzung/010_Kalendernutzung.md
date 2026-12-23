@@ -62,6 +62,7 @@ Achten Sie darauf, dass die Termine im korrekten Kalender, also Benutzer hinterl
 ![](../../static/img/Admin/kalender_termine5.png)
 :::  
 
+<
 ## Kalender abonnieren  
 
 Um eine schnelle Einrichtung einer "nur Lesen" Funktion zu ermöglichen, können Sie den Praxiskalender abonnieren.  
@@ -77,70 +78,14 @@ Anleitungen der Systeme sind jeweils verlinkt.
 :::caution Achtung:  
 
 Bitte beachten Sie, dass diese Form des Abonnements eine Zeitverzögerung bedeuten kann. Google bietet auf diesem Weg keine sekündliche 
-Live-update Variante.  
+Live-update Variante.
 
-:::   
+:::    
 
-
-## Kalender abonnieren  
-
-Um eine schnelle Einrichtung einer "nur Lesen" Funktion zu ermöglichen, können Sie den Praxiskalender abonnieren.  
-Klicken Sie dazu oben rechts in der Kalenderansicht auf "Kalender abonnieren".  
-
-![kalenderabo1.png](../../static/img/Admin/kalenderabo1.png)   
-
-Nun wird Ihnen ein Link angezeigt und Sie können in verschiedenen Systemen diesen für das Abonnement nutzen. Die 
-Anleitungen der Systeme sind jeweils verlinkt.  
-
-![kalenderabo2.png](../../static/img/Admin/kalenderabo2.png)   
-
-:::caution Achtung:  
-
-Bitte beachten Sie, dass diese Form des Abonnements eine Zeitverzögerung bedeuten kann. Google bietet auf diesem Weg keine sekündliche 
-Live-update Variante.  
-
-
-:::   
->>>>>>> Stashed changes
 ## Kalender synchronisieren 
 
 Wenn Sie Ihren persönlichen Kalender mit dem debevet Kalender synchronisieren möchte, können Sie dieses selbst einrichten.  
 Der Unterschied zum Abonnement liegt vor allem darin, dass die Synchronisation "schneller" sein kann. Die Einrichtung ist aber aufwändiger.
-
-### Kalender mit dem iPhone oder iPad synchronisiseren  
-
-Debevet bietet Ihnen die Möglichkeit, sowohl ausgewählte debevet-Kalender als auch Ihre Kundendaten mit Ihrem
-iPhone oder iPad zu synchronisieren. Termine können ebenfalls mit dem Smartphone erstellt werden und werden nach 
-debevet geschrieben. Kundendaten werden lediglich zum Lesen synchronisiert.   
-
-Öffnen Sie an Ihrem Mobilgerät die **Einstellungen** und wählen den Einstellungspunkt **Kalender**. 
-Wählen Sie **Accounts** und dann **Account hinzufügen**.  
-
-![](../../static/img/Admin/kalender1.png) 
-
-Nun wählen Sie ganz unten **Andere**.  
-Dann wählen Sie **CalDAV Account hinzufügen**.  
-
-![](../../static/img/Admin/kalender2.png)  
-
-Füllen Sie die Felder aus. Als Server geben Sie **sync.debevet.de** ein.
-
-Der Benutzername setzt sich aus Ihrer Praxisnummer und dem jeweiligen Benutzernamen zusammen:
-Wenn ihre Praxisnummer 012345 und Ihr Benutzername mustm wäre, müssten Sie in das Eingabefeld 012345_mustm eingeben.
-
-Das Passwort ist das Passwort des jeweiligen Benutzers. Die Beschreibung können Sie für sich frei wählen. Drücken Sie nun oben rechts auf **Weiter**.  
-
-![](../../static/img/Admin/kalender3.png)   
-
-Sollten sie eine Meldung wie die folgende sehen, klicken Sie auf **Fortfahren**.  
-
-![](../../static/img/Admin/kalender4.png)  
-
-### Kalender mit Android synchronisieren   
-
-Mithilfe von CalDAV-Anwendungen, wie z.B. DAVdroid, können Sie Ihren Praxis-Kalender und Ihre Kunden mit dem Kalender
-oder der Kontaktliste Ihres Smartphones oder Tablets synchronisieren. Ebenfalls können Termine nach debevet geschrieben werden. 
-Kontaktinformationen (Name, Anschrift etc.) können aktuell nur gelesen über das Android-Gerät aber nicht verändert werden.   
 
 ### Zugriffsrechte gewähren 
 
