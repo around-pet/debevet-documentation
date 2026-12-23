@@ -94,24 +94,6 @@ Zur Auswahl stehen das ZugPferd Format und XML Format
  
 Wenn Sie alles eingerichtet haben, klicken Sie oben rechts "Speichern" und dann "Aktivieren".      
 
-### Umsatzsteuer ID Pflicht bei E-Rechnung   
-
-Um eine E-Rechnung erstellen zu können, müssen Sie an all Ihren Kunden eine Umsatzsteuer ID hinterlegen, wenn diese Kunden 
-eine E-Rechnung erhalten sollen. Ebenso ist die Angabe der vollen Adresse und des Landes Pflicht.  
-
-:::caution Achtung!  
-
-Bitte beachten Sie, dass aktuell die E-Rechnungspflicht nur innerhalb Deutschlands besteht. Ausländischen Kunden soll und muss 
-weiterhin eine normale Reverse-Charge Rechnung ausgestellt werden. Eine Erstellung von E-Rechnung ist für diese Kunden nicht möglich.   
-
-:::   
-
-Damit Sie schnell und einfach prüfen können, bei welchen Kunden noch Daten fehlen und können hier direkt zum Kunden "springen",
-um die Daten zu ergänzen. Diese Übersicht finden Sie in der Erweiterung.   
-
-![kundendaten_pruefen.png](../../static/img/Rechnungen/kundendaten_pruefen.png)  
-
-
 ### Abweichendes Format am Kunden
 
 Für einzelne Kunden, die ein anderes Format als das Praxisformat wünschen, können Sie dies am Kunden unter dem Reiter
