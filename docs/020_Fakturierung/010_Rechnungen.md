@@ -402,7 +402,7 @@ Die rechtlich korrekte Darstellung mit Nutzung der NETTO Preise kann unser Progr
 
 ## Steuer ID am Kunden hinterlegen
 
-Zunächst müssen Sie den Kunden aufrufen. Klicken Sie dann den Reiter **Allgemein** und tragen dann die Umsatzsteuer ID des Kunden
+Zunächst müssen Sie den Kunden aufrufen. Klicken Sie dann den Reiter **Allgemein** und tragen dann die Umsatzsteuer ID (Umsatzsteuer Nr.) des Kunden
 im passenden Feld ein. Anschließend müssen Sie mit Klick auf den **Haken** die Eingabe übernehmen. Erst danach oben rechts auf **Speichern** klicken.  
 
 ![](../../static/img/Rechnungen/reverse_charge1.png)
@@ -631,7 +631,24 @@ Klicken Sie nun auf den Reiter **Fakturierung**. Dort können Sie die Zahl an Ta
 
 Wenn Sie nun ein Tier behandeln, wird Ihnen am Kundennamen links eine rote Zahl angezeigt, welche patientenübergreifend offene Rechnungen anzeigt.  
 
-![](../../static/img/Rechnungen/zahlungsbadge2.png)    
+![](../../static/img/Rechnungen/zahlungsbadge2.png)      
+
+## Offene Summe auf Rechnung darstellen  
+
+Uns erreichten viele Anfragen, ob es möglich sei, bei teilgezahlten Rechnungen die "Restsumme", die noch offen ist, auf die 
+Rechnung zu drucken, damit der Kunde einen besseren Überblick hat.   
+
+Die ist möglich, indem eine pdf nach einer eingegangenen Teilzahlung neu erstellt wird. Wenn Sie dem Kunden eine solche "Restsummen-Rechnung" 
+senden oder drucken möchten, klicken Sie an der betreffenden Rechnung nach Buchen der Zahlung oben rechts auf den kleinen Dropdownpfeil und dann 
+setzen Sie die Checkbox "pdf neu erstellen" auf aktiv.  
+
+![pdf_neu_erstellen.png](../../static/img/Rechnungen/pdf_neu_erstellen.png)
+
+Wenn Sie nun das Symbol zum Drucken oder Senden klicken, wird die veränderte Darstellung via Mail versendet oder als pdf für Sie zum Druck geöffnet.    
+Die offene Restsumme wird unten getrennt aufgeführt. 
+
+![pdf_neu_erstellen2.png](../../static/img/Rechnungen/pdf_neu_erstellen2.png)
+
 
 ## Offene Posten der Praxis /Außenstände   
 
