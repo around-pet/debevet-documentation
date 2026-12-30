@@ -293,7 +293,7 @@ Dieser Beispieltext wird empfohlen:
 
 1 OP
 
-Für den Hund "{PATIENT_CALLNAME}" der Familie  {CUSTOMER_LASTNAME}.
+Für den Hund "`{PATIENT_CALLNAME}`" der Familie  `{CUSTOMER_CALLNAME}`
 
 Dosierung:  2-3 x tgl.    eingeben.
 

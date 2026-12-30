@@ -370,5 +370,5 @@ Nun öffnet sich die Maske, in der Sie dem Profil einen Namen geben können und 
 Um eigene Pauschalen für Laborangebote zu nutzen und abzurechnen können Sie neben den GOT Posten natürlich auch eigene anlegen.
 Diese werden dann als **Produkt** angelegt. Hier erfahren Sie, wie Sie Produkte anlegen:  
 
-[Produkte anlegen](docs/Warenwirtschaft/Produkte#neue-produkte-anlegen)  
+[Produkte anlegen](/docs/Warenwirtschaft/Produkte#neue-produkte-anlegen)
 

@@ -1,8 +1,8 @@
+
 // @ts-check
 // Note: type annotations allow type checking and IDEs autocompletion
 
-const lightCodeTheme = require('prism-react-renderer/themes/github');
-const darkCodeTheme = require('prism-react-renderer/themes/dracula');
+const {themes: prismThemes} = require('prism-react-renderer');
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -10,29 +10,30 @@ const config = {
     url: 'https://handbuch.debevet.de/',
     baseUrl: '/',
     onBrokenLinks: 'throw',
-    onBrokenMarkdownLinks: 'warn',
+    markdown: {
+        hooks: {
+            onBrokenMarkdownLinks: 'warn',
+        },
+    },
     favicon: 'img/debevet.svg',
     trailingSlash: false,
+
     plugins: [
         [
-            require.resolve("@cmfcmf/docusaurus-search-local"),
+            require.resolve('@cmfcmf/docusaurus-search-local'),
             {
                 indexBlog: true,
                 indexPages: false,
-                language: "de",
+                language: 'de',
             },
         ],
     ],
 
-    // GitHub pages deployment config.
-    // If you aren't using GitHub pages, you don't need these.
-    organizationName: 'around-pet', // Usually your GitHub org/user name.
-    projectName: 'debevet-documentation', // Usually your repo name.
+    // GitHub Pages deployment configuration
+    organizationName: 'around-pet',
+    projectName: 'debevet-documentation',
     deploymentBranch: 'debevet-documentation',
 
-    // Even if you don't use internalization, you can use this field to set useful
-    // metadata like html lang. For example, if your site is Chinese, you may want
-    // to replace "en" with "zh-Hans".
     i18n: {
         defaultLocale: 'en',
         locales: ['en'],
@@ -45,15 +46,11 @@ const config = {
             ({
                 docs: {
                     sidebarPath: require.resolve('./sidebars.js'),
-                    // Please change this to your repo.
-                    // Remove this to remove the "edit this page" links.
                     editUrl:
                         'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
                 },
                 blog: {
                     showReadingTime: true,
-                    // Please change this to your repo.
-                    // Remove this to remove the "edit this page" links.
                     editUrl:
                         'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
                 },
@@ -80,7 +77,6 @@ const config = {
                         position: 'left',
                         label: 'Handbuch',
                     },
-
                     {
                         href: 'https://app.debevet.de/',
                         label: 'zu meinem Account',
@@ -88,6 +84,7 @@ const config = {
                     },
                 ],
             },
+
             footer: {
                 style: 'dark',
                 links: [
@@ -108,13 +105,14 @@ const config = {
                                 href: 'https://www.debevet.de/impressum/',
                             },
                         ],
-                    }
+                    },
                 ],
                 copyright: `Copyright © ${new Date().getFullYear()} around.pet Built with Docusaurus.`,
             },
+
             prism: {
-                theme: lightCodeTheme,
-                darkTheme: darkCodeTheme,
+                theme: prismThemes.github,
+                darkTheme: prismThemes.dracula,
             },
         }),
 };

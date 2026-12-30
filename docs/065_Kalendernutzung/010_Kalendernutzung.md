@@ -116,9 +116,6 @@ In das Feld Basis-URL geben Sie "sync.debevet.de" ein
 
 Der Benutzername setzt sich aus Ihrer Praxisnummer und dem jeweiligen Benutzernamen zusammen: Wenn Ihre Praxisnummer 012345 und Ihr Benutzername benutzer wäre, müssten Sie in das Eingabefeld von DAVdroid 012345_benutzer eingeben.
 
-<<<<<<< Updated upstream
-Das Passwort ist das Passwort des jeweiligen Benutzers.  
-=======
 Das Passwort ist das Passwort des jeweiligen Benutzers.
 
 ![](../../static/img/Admin/davdroid-einrichten.png)
