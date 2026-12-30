@@ -1,0 +1,36 @@
+diff --git a/node_modules/@cmfcmf/docusaurus-search-local/lib/client/theme/SearchBar/index.js b/node_modules/@cmfcmf/docusaurus-search-local/lib/client/theme/SearchBar/index.js
+index df3886d..a2f85f4 100644
+--- a/node_modules/@cmfcmf/docusaurus-search-local/lib/client/theme/SearchBar/index.js
++++ b/node_modules/@cmfcmf/docusaurus-search-local/lib/client/theme/SearchBar/index.js
+@@ -232,6 +232,7 @@ const SearchBar = () => {
+                                     fields: ["title"],
+                                     boost: titleBoost,
+                                     wildcard: mylunr.Query.wildcard.TRAILING,
++                                    usePipeline: false,
+                                 });
+                                 query.term(terms, {
+                                     fields: ["content"],
+@@ -241,6 +242,7 @@ const SearchBar = () => {
+                                     fields: ["content"],
+                                     boost: contentBoost,
+                                     wildcard: mylunr.Query.wildcard.TRAILING,
++                                    usePipeline: false,
+                                 });
+                                 query.term(terms, {
+                                     fields: ["tags"],
+@@ -250,6 +252,7 @@ const SearchBar = () => {
+                                     fields: ["tags"],
+                                     boost: tagsBoost,
+                                     wildcard: mylunr.Query.wildcard.TRAILING,
++                                    usePipeline: false,
+                                 });
+                                 if (indexDocSidebarParentCategories) {
+                                     query.term(terms, {
+@@ -260,6 +263,7 @@ const SearchBar = () => {
+                                         fields: ["sidebarParentCategories"],
+                                         boost: parentCategoriesBoost,
+                                         wildcard: mylunr.Query.wildcard.TRAILING,
++                                    usePipeline: false,
+                                     });
+                                 }
+                             })

@@ -36,7 +36,7 @@ Hier tragen Sie nun alle Ihre Daten ein und klicken dann oben rechts auf "Speich
 Die Hinterlegung eines Logos ist im debevet evtl. anders, als Sie es von anderen Programmen kennen. Sie hinterlegen nicht nur das Logo, sondern ein Briefpapier.
 Wir helfen Ihnen bei Bedarf gern dabei, eine Anleitung dazu finden Sie hier: 
 
-[Logo/Hintergrund anlegen](/docs/Administration/Layouts#2-hintergrund)  
+[Logo/Hintergrund anlegen](/docs/Administration/Layouts#2-hintergrund---logo)
 
 ## 2. Kunden und Patienten anlegen    
 
